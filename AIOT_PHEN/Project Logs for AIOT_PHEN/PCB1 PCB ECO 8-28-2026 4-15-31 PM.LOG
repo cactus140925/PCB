@@ -1,0 +1,17 @@
+Added Component: Designator=U2(TPS63802 MINI)
+Add component (AddParameter): Name = "Channel ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "TPS63802 Mini"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "FootprintName"; Value = "TPS63802 MINI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Group ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ManufacturerPart"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "OriginFootprint"; Value = "TPS63802 MINI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reuse Block"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SupplierPart"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "TPS63802 Mini"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet1 Member=Component U1 lora_rf_ra01sh
+Added Member To Class: ClassName=Sheet1 Member=Component U2 TPS63802 Mini
+Added Room: Name=Sheet1

@@ -1,0 +1,50 @@
+Removed Pin From Net: NetName=BUSY Pin=JP1-8
+Removed Pin From Net: NetName=GND Pin=JP2-3
+Removed Pin From Net: NetName=+3V3 Pin=JP2-4
+Removed Member From Class: ClassName=Sheet1 Member=JP2
+Added Component: Designator=U3(SOP65P640X150-20N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/PCF8574TS/NXP+Semiconductors/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "NXP Semiconductors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "PCF8574TS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SSOP-20 NXP Semiconductors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/PCF8574TS/NXP+Semiconductors/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=SDA_DSP Pin=t-4
+Added Pin To Net: NetName=SCL_DSP Pin=t-5
+Added Pin To Net: NetName=DIO3 Pin=t-6
+Added Pin To Net: NetName=INT_BNO Pin=t-8
+Added Pin To Net: NetName=RST_BNO Pin=t-9
+Added Pin To Net: NetName=TX_ESP Pin=t-10
+Added Pin To Net: NetName=RX_ESP Pin=t-11
+Added Pin To Net: NetName=DIO1 Pin=t-12
+Added Pin To Net: NetName=BNT2 Pin=t-16
+Added Pin To Net: NetName=BUSY Pin=t-17
+Added Pin To Net: NetName=MOSI Pin=t-19
+Added Pin To Net: NetName=SCK Pin=t-20
+Added Pin To Net: NetName=MISO Pin=t-21
+Added Pin To Net: NetName=CS_SD Pin=t-22
+Added Pin To Net: NetName=PS0 Pin=t-23
+Added Pin To Net: NetName=DC Pin=t-24
+Added Pin To Net: NetName=BUZZ Pin=t-25
+Added Pin To Net: NetName=BNT1 Pin=t-26
+Added Pin To Net: NetName=CS_BNO Pin=t-31
+Added Pin To Net: NetName=SCK1 Pin=t-32
+Added Pin To Net: NetName=MOSI1 Pin=t-33
+Added Pin To Net: NetName=MISO1 Pin=t-34
+Added Pin To Net: NetName=CS_EINK Pin=t-35
+Added Pin To Net: NetName=LED STATE Pin=t-37
+Added Pin To Net: NetName=SOS Pin=t-38
+Added Pin To Net: NetName=ADC_BAT Pin=t-39
+Added Pin To Net: NetName=BUSY_Eink Pin=JP1-8
+Added Pin To Net: NetName=BUSY_Eink Pin=t-36
+Added Net: Name=BUSY_Eink
+Added Pin To Net: NetName=CS_LoRa Pin=R20-1
+Added Pin To Net: NetName=CS_LoRa Pin=t-18
+Added Pin To Net: NetName=CS_LoRa Pin=U1-15
+Added Net: Name=CS_LoRa
+Added Pin To Net: NetName=RST_LoRa Pin=R19-1
+Added Pin To Net: NetName=RST_LoRa Pin=t-7
+Added Pin To Net: NetName=RST_LoRa Pin=U1-4
+Added Net: Name=RST_LoRa
+Added Member To Class: ClassName=Sheet1 Member=Component U3 PCF8574TS
+Added Room: Name=Sheet1

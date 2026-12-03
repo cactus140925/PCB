@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [sensor_MCU.PrjPcb]
+   Generated File[PCB4.TXT]
+   Generated File[PCB4.LDP]
+   Generated File[PCB4.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 10:23:00 AM On 10/12/2026

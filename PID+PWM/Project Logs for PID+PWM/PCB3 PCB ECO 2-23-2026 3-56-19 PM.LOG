@@ -1,0 +1,16 @@
+Change Component Footprint: Designator=C3 Old Footprint=tu hoa 4mm New Footprint=CP1/2
+Change Component Footprint: Designator=C4 Old Footprint=tu hoa 4mm New Footprint=CP1/2
+Change Component Comment : Designator=C3 Old Comment=22uF New Comment=10uF
+Change Component Comment : Designator=C4 Old Comment=22uF New Comment=10uF
+Change Component Designator: OldDesignator=LCD I2C NewDesignator=JP1
+Change component parameters: Designator = "C3" ("C3"); Footprint = "tu hoa 4mm"; UniqueID = "\LBEAQJUW" ("\LBEAQJUW")
+Change component parameters (AddParameter): Name = "Description 1"; Value = "10 => 220uF/6,3V/10V - 10uF => 100uF/16V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Description 2"; Value = "0,1uF => 33uF/50V - 10uF => 22uF/63V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Description 3"; Value = "0,47uF => 10uF/100V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10uF/50V"; VariantName = "[No Variations]"
+Change component parameters: Designator = "C4" ("C4"); Footprint = "tu hoa 4mm"; UniqueID = "\AWZGFMTZ" ("\AWZGFMTZ")
+Change component parameters (AddParameter): Name = "Description 1"; Value = "10 => 220uF/6,3V/10V - 10uF => 100uF/16V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Description 2"; Value = "0,1uF => 33uF/50V - 10uF => 22uF/63V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Description 3"; Value = "0,47uF => 10uF/100V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = "10uF/50V"; VariantName = "[No Variations]"
+Added Room: Name=Sheet3

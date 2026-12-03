@@ -1,0 +1,200 @@
+Removed Pin From Net: NetName=3V3 Pin=JP1-1
+Removed Pin From Net: NetName=GND Pin=JP1-2
+Removed Pin From Net: NetName=NetJP1_3 Pin=LDR1-2
+Removed Pin From Net: NetName=NetJP1_4 Pin=LDR2-2
+Removed Pin From Net: NetName=NetJP1_3 Pin=RN1-2
+Removed Pin From Net: NetName=NetJP1_4 Pin=RN1-3
+Change Component Footprint: Designator=JP1 Old Footprint=JP 1x10 DC New Footprint=JP 1x4 DT
+Change Component Comment : Designator=JP1 Old Comment=JP 1x10 2.54 New Comment=JP 1x4 2.54
+Change component parameters: Designator = "JP1" ("JP1"); Footprint = "JP 1x10 DC"; UniqueID = "\CTSTGFJO" ("\CTSTGFJO")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH000903"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Component: Designator=H3(XH2.54M-2)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001283"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Header 2P XH2.54-2P Ð?c Th?ng"; VariantName = "[No Variations]"
+Added Component: Designator=H?(Header 10P DC 2.54)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH007094"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Header 10P XH2.54-10P Ð?c Cong"; VariantName = "[No Variations]"
+Added Component: Designator=JP2(JP 1x3 DT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000903"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Component: Designator=JP3(JP 1x3 DT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000903"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Component: Designator=JP?(JP 1x4 DT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000903"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Component: Designator=KF1(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Component: Designator=KF2(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Component: Designator=KF3(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Component: Designator=KF4(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Component: Designator=KF5(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Component: Designator=KF6(Con 2 KF301 5.08)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000987"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "CON 2 KF301-2P 5.08MM Xanh Duong"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5 Pin=H3-1
+Added Pin To Net: NetName=GND Pin=H3-2
+Added Pin To Net: NetName=3V3 Pin=H?-1
+Added Pin To Net: NetName=GND Pin=H?-2
+Added Pin To Net: NetName=GND Pin=JP3-1
+Added Pin To Net: NetName=GND Pin=JP?-3
+Added Pin To Net: NetName=3V3 Pin=JP?-4
+Added Pin To Net: NetName=+5 Pin=KF1-1
+Added Pin To Net: NetName=GND Pin=KF1-2
+Added Pin To Net: NetName=GND Pin=KF2-1
+Added Pin To Net: NetName=3V3 Pin=KF2-2
+Added Pin To Net: NetName=NetJP1_4 Pin=U1-J3_6
+Added Pin To Net: NetName=NetJP1_3 Pin=U1-J3_7
+Added Pin To Net: NetName=A_1 Pin=KF3-2
+Added Pin To Net: NetName=A_1 Pin=U2-J1_6
+Added Net: Name=A_1
+Added Pin To Net: NetName=A_2 Pin=KF6-2
+Added Pin To Net: NetName=A_2 Pin=U2-J1_12
+Added Net: Name=A_2
+Added Pin To Net: NetName=A_3 Pin=KF4-2
+Added Pin To Net: NetName=A_3 Pin=U2-J1_16
+Added Net: Name=A_3
+Added Pin To Net: NetName=A_4 Pin=KF5-2
+Added Pin To Net: NetName=A_4 Pin=U2-J1_18
+Added Net: Name=A_4
+Added Pin To Net: NetName=B_1 Pin=KF3-1
+Added Pin To Net: NetName=B_1 Pin=U2-J1_7
+Added Net: Name=B_1
+Added Pin To Net: NetName=B_2 Pin=KF6-1
+Added Pin To Net: NetName=B_2 Pin=U2-J1_15
+Added Net: Name=B_2
+Added Pin To Net: NetName=B_3 Pin=KF4-1
+Added Pin To Net: NetName=B_3 Pin=U2-J1_17
+Added Net: Name=B_3
+Added Pin To Net: NetName=B_4 Pin=KF5-1
+Added Pin To Net: NetName=B_4 Pin=U2-J1_19
+Added Net: Name=B_4
+Added Pin To Net: NetName=NetH?_3 Pin=H?-3
+Added Pin To Net: NetName=NetH?_3 Pin=LDR1-2
+Added Pin To Net: NetName=NetH?_3 Pin=RN1-2
+Added Net: Name=NetH?_3
+Added Pin To Net: NetName=NetH?_4 Pin=H?-4
+Added Pin To Net: NetName=NetH?_4 Pin=LDR2-2
+Added Pin To Net: NetName=NetH?_4 Pin=RN1-3
+Added Net: Name=NetH?_4
+Added Pin To Net: NetName=NetH?_5 Pin=H?-5
+Added Pin To Net: NetName=NetH?_5 Pin=LDR3-2
+Added Pin To Net: NetName=NetH?_5 Pin=RN1-4
+Added Net: Name=NetH?_5
+Added Pin To Net: NetName=NetH?_6 Pin=H?-6
+Added Pin To Net: NetName=NetH?_6 Pin=LDR4-2
+Added Pin To Net: NetName=NetH?_6 Pin=RN1-5
+Added Net: Name=NetH?_6
+Added Pin To Net: NetName=NetH?_7 Pin=H?-7
+Added Pin To Net: NetName=NetH?_7 Pin=LDR5-2
+Added Pin To Net: NetName=NetH?_7 Pin=RN1-6
+Added Net: Name=NetH?_7
+Added Pin To Net: NetName=NetH?_8 Pin=H?-8
+Added Pin To Net: NetName=NetH?_8 Pin=LDR6-2
+Added Pin To Net: NetName=NetH?_8 Pin=RN1-7
+Added Net: Name=NetH?_8
+Added Pin To Net: NetName=NetH?_9 Pin=H?-9
+Added Pin To Net: NetName=NetH?_9 Pin=LDR7-2
+Added Pin To Net: NetName=NetH?_9 Pin=RN1-8
+Added Net: Name=NetH?_9
+Added Pin To Net: NetName=NetH?_10 Pin=H?-10
+Added Pin To Net: NetName=NetH?_10 Pin=LDR8-2
+Added Pin To Net: NetName=NetH?_10 Pin=RN1-9
+Added Net: Name=NetH?_10
+Added Pin To Net: NetName=NetJP1_1 Pin=JP1-1
+Added Pin To Net: NetName=NetJP1_1 Pin=U1-J3_9
+Added Net: Name=NetJP1_1
+Added Pin To Net: NetName=NetJP1_2 Pin=JP1-2
+Added Pin To Net: NetName=NetJP1_2 Pin=U1-J3_8
+Added Net: Name=NetJP1_2
+Added Pin To Net: NetName=NetJP2_1 Pin=JP2-1
+Added Pin To Net: NetName=NetJP2_1 Pin=U1-J3_18
+Added Net: Name=NetJP2_1
+Added Pin To Net: NetName=NetJP2_2 Pin=JP2-2
+Added Pin To Net: NetName=NetJP2_2 Pin=U1-J1_11
+Added Net: Name=NetJP2_2
+Added Pin To Net: NetName=NetJP2_3 Pin=JP2-3
+Added Pin To Net: NetName=NetJP2_3 Pin=U1-J1_10
+Added Net: Name=NetJP2_3
+Added Pin To Net: NetName=RX_DEBUG Pin=JP3-2
+Added Pin To Net: NetName=RX_DEBUG Pin=U1-J3_3
+Added Net: Name=RX_DEBUG
+Added Pin To Net: NetName=SCL Pin=JP?-2
+Added Pin To Net: NetName=SCL Pin=U2-J3_9
+Added Net: Name=SCL
+Added Pin To Net: NetName=SDA Pin=JP?-1
+Added Pin To Net: NetName=SDA Pin=U2-J3_8
+Added Net: Name=SDA
+Added Pin To Net: NetName=TX_DEBUG Pin=JP3-3
+Added Pin To Net: NetName=TX_DEBUG Pin=U1-J3_2
+Added Net: Name=TX_DEBUG
+Added Member To Class: ClassName=Sheet2 Member=Component H3 Header 2P 2.54 Duc Thang
+Added Member To Class: ClassName=Sheet2 Member=Component H? Header 10P 2.54 Duc Cong
+Added Member To Class: ClassName=Sheet2 Member=Component JP2 JP 1x3 2.54
+Added Member To Class: ClassName=Sheet2 Member=Component JP3 JP 1x3 2.54
+Added Member To Class: ClassName=Sheet2 Member=Component JP? JP 1x4 2.54
+Added Member To Class: ClassName=Sheet2 Member=Component KF1 CON 2 KF301
+Added Member To Class: ClassName=Sheet2 Member=Component KF2 CON 2 KF301
+Added Member To Class: ClassName=Sheet2 Member=Component KF3 CON 2 KF301
+Added Member To Class: ClassName=Sheet2 Member=Component KF4 CON 2 KF301
+Added Member To Class: ClassName=Sheet2 Member=Component KF5 CON 2 KF301
+Added Member To Class: ClassName=Sheet2 Member=Component KF6 CON 2 KF301
+Added Room: Name=Sheet2

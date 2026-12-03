@@ -1,0 +1,5 @@
+Added Component: Designator=B1(pin LiPo)
+Added Component: Designator=B2(pin LiPo)
+Added Member To Class: ClassName=Sheet1 Member=Component B1 pin
+Added Member To Class: ClassName=Sheet1 Member=Component B2 pin
+Added Room: Name=Sheet1

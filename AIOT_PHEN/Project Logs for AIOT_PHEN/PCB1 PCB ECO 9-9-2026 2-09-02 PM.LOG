@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=NetH2_2 Pin=M2-8
+Removed Pin From Net: NetName=GND Pin=M2-9
+Change Component Designator: OldDesignator=BOOT NewDesignator=SW3
+Change Component Designator: OldDesignator=BUZZ NewDesignator=LS1
+Change Component Designator: OldDesignator=EINK NewDesignator=JP1
+Change Component Designator: OldDesignator=MICRO SD NewDesignator=P1
+Change Component Designator: OldDesignator=PCF8574 NewDesignator=U3
+Change Component Designator: OldDesignator=RESET NewDesignator=SW4
+Change Component Designator: OldDesignator=RX TX GND 3V3 NewDesignator=JP2
+Change Component Designator: OldDesignator=SOS NewDesignator=S1
+Change Component Designator: OldDesignator=TPS NewDesignator=U2
+Change Component Designator: OldDesignator=TYPE_C NewDesignator=J1
+Added Pin To Net: NetName=GND Pin=M2-8
+Added Pin To Net: NetName=NetH2_2 Pin=M2-9
+Added Room: Name=Sheet1

@@ -1,0 +1,67 @@
+Removed Pin From Net: NetName=SCK1 Pin=U1-12
+Removed Pin From Net: NetName=MISO1 Pin=U1-13
+Removed Pin From Net: NetName=MOSI1 Pin=U1-14
+Change Component Comment : Designator=R13 Old Comment=100K New Comment=220k
+Change Component Comment : Designator=H1 Old Comment=Header 2P 2.54  New Comment=Header 2P 2.54
+Added Component: Designator=JP2(JP 1x4 DT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000903"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+3V3 Pin=D1-2
+Added Pin To Net: NetName=GND Pin=JP1-2
+Added Pin To Net: NetName=MOSI1 Pin=JP1-3
+Added Pin To Net: NetName=+3V3 Pin=JP1-7
+Added Pin To Net: NetName=BUSY Pin=JP1-8
+Added Pin To Net: NetName=SCK1 Pin=JP1-10
+Added Pin To Net: NetName=GND Pin=JP1-11
+Added Pin To Net: NetName=GND Pin=JP2-3
+Added Pin To Net: NetName=+3V3 Pin=LS1-1
+Added Pin To Net: NetName=GND Pin=SW1-2
+Added Pin To Net: NetName=GND Pin=SW1-4
+Added Pin To Net: NetName=NetS1_3 Pin=SW2-2
+Added Pin To Net: NetName=GND Pin=SW2-4
+Added Pin To Net: NetName=+3V3 Pin=U1-1
+Added Pin To Net: NetName=GND Pin=U1-3
+Added Pin To Net: NetName=SCK Pin=U1-12
+Added Pin To Net: NetName=MISO Pin=U1-13
+Added Pin To Net: NetName=MOSI Pin=U1-14
+Added Pin To Net: NetName=+3V3 Pin=U5-1
+Added Pin To Net: NetName=GND Pin=U5-2
+Change Net Name : Old Net Name=NetS1_1 New Net Name=SOS
+Added Pin To Net: NetName=3V3 Pin=JP2-4
+Added Net: Name=3V3
+Added Pin To Net: NetName=BLK Pin=JP1-6
+Added Net: Name=BLK
+Added Pin To Net: NetName=BNT1 Pin=SW2-1
+Added Pin To Net: NetName=BNT1 Pin=SW2-3
+Added Net: Name=BNT1
+Added Pin To Net: NetName=BNT2 Pin=SW1-1
+Added Pin To Net: NetName=BNT2 Pin=SW1-3
+Added Net: Name=BNT2
+Added Pin To Net: NetName=CS_EINK Pin=JP1-4
+Added Net: Name=CS_EINK
+Added Pin To Net: NetName=DC Pin=JP1-9
+Added Net: Name=DC
+Added Pin To Net: NetName=RST_EINK Pin=JP1-5
+Added Net: Name=RST_EINK
+Added Pin To Net: NetName=RX_DEBUG Pin=JP2-1
+Added Net: Name=RX_DEBUG
+Added Pin To Net: NetName=RX_ESP Pin=U5-4
+Added Net: Name=RX_ESP
+Added Pin To Net: NetName=SCK_ Pin=JP1-12
+Added Net: Name=SCK_
+Added Pin To Net: NetName=SCL_DSP Pin=U1-4
+Added Net: Name=SCL_DSP
+Added Pin To Net: NetName=SDA_DSP Pin=U1-6
+Added Net: Name=SDA_DSP
+Added Pin To Net: NetName=SDA Pin=JP1-1
+Added Net: Name=SDA
+Added Pin To Net: NetName=TX_DEBUG Pin=JP2-2
+Added Net: Name=TX_DEBUG
+Added Pin To Net: NetName=TX_ESP Pin=U5-3
+Added Net: Name=TX_ESP
+Added Member To Class: ClassName=Sheet1 Member=Component JP2 JP 1x4 2.54
+Added Member To Class: ClassName=Sheet1 Member=Component U1 lora_rf_ra01sh

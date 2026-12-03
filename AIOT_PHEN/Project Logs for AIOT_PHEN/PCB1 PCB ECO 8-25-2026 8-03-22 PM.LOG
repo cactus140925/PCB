@@ -1,0 +1,16 @@
+Added Component: Designator=S1(SW_B3F-4050)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Omron Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "B3F-4050"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/B3F-4050/Omron%20Electronics%20Inc-EMC%20Div/view-part/274265/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetS1_1 Pin=S1-1
+Added Pin To Net: NetName=NetS1_1 Pin=S1-2
+Added Pin To Net: NetName=NetS1_3 Pin=S1-3
+Added Pin To Net: NetName=NetS1_3 Pin=S1-4
+Added Member To Class: ClassName=Sheet1 Member=Component R13 100K
+Added Member To Class: ClassName=Sheet1 Member=Component S1 B3F-4050
+Added Member To Class: ClassName=Sheet1 Member=Component U1 lora_rf_ra01sh
+Added Member To Class: ClassName=Sheet1 Member=Component U1 DPS310

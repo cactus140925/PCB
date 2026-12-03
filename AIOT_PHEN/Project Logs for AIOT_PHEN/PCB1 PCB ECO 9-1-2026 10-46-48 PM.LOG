@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=SDA_DSP Pin=t-4
+Removed Pin From Net: NetName=SCL_DSP Pin=t-5
+Added Pin To Net: NetName=SCL_DSP Pin=t-4
+Added Pin To Net: NetName=SDA_DSP Pin=t-5
+Added Member To Class: ClassName=Sheet1 Member=Component U3 PCF8574T/3,518

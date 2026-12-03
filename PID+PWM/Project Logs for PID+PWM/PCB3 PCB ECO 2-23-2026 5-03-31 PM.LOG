@@ -1,0 +1,70 @@
+Removed Pin From Net: NetName=PWM Pin=U1-2
+Removed Pin From Net: NetName=SD Pin=U1-3
+Removed Pin From Net: NetName=PWM1 Pin=U2-2
+Removed Pin From Net: NetName=SD Pin=U2-3
+Change Component Comment : Designator=C3 Old Comment=10uF New Comment=22uF
+Change Component Comment : Designator=C4 Old Comment=10uF New Comment=22uF
+Added Component: Designator=JP2(JP 1x3 DC)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000904"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Cong Ð?ng"; VariantName = "[No Variations]"
+Added Component: Designator=JP3(JP 1x3 DC)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000904"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Cong Ð?ng"; VariantName = "[No Variations]"
+Added Component: Designator=JP4(JP 1x4 DT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000903"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Component: Designator=JP5(JP 1x2 DC)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000904"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Cong Ð?ng"; VariantName = "[No Variations]"
+Added Component: Designator=VR1(VR-D1)
+Add component (AddParameter): Name = "Value"; Value = "Volume Dual 50K"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=JP2-2
+Added Pin To Net: NetName=GND Pin=JP3-2
+Added Pin To Net: NetName=PWM Pin=JP4-1
+Added Pin To Net: NetName=SD Pin=JP4-2
+Added Pin To Net: NetName=GND Pin=JP4-3
+Added Pin To Net: NetName=PWM1 Pin=JP4-4
+Added Pin To Net: NetName=GND Pin=JP5-1
+Added Pin To Net: NetName=SD Pin=JP5-2
+Added Pin To Net: NetName=PWM Pin=U3-26
+Added Pin To Net: NetName=PWM1 Pin=U3-27
+Added Pin To Net: NetName=SD Pin=U3-28
+Added Pin To Net: NetName=GND Pin=VR1-1
+Added Pin To Net: NetName=VCC Pin=VR1-3
+Added Pin To Net: NetName=ADC Pin=U3-25
+Added Pin To Net: NetName=ADC Pin=VR1-2
+Added Net: Name=ADC
+Added Pin To Net: NetName=NetJP2_1 Pin=JP2-1
+Added Pin To Net: NetName=NetJP2_1 Pin=U2-2
+Added Net: Name=NetJP2_1
+Added Pin To Net: NetName=NetJP2_3 Pin=JP2-3
+Added Pin To Net: NetName=NetJP2_3 Pin=U2-3
+Added Net: Name=NetJP2_3
+Added Pin To Net: NetName=NetJP3_1 Pin=JP3-1
+Added Pin To Net: NetName=NetJP3_1 Pin=U1-3
+Added Net: Name=NetJP3_1
+Added Pin To Net: NetName=NetJP3_3 Pin=JP3-3
+Added Pin To Net: NetName=NetJP3_3 Pin=U1-2
+Added Net: Name=NetJP3_3
+Added Member To Class: ClassName=Sheet3 Member=Component JP2 JP 1x3 2.54
+Added Member To Class: ClassName=Sheet3 Member=Component JP3 JP 1x3 2.54
+Added Member To Class: ClassName=Sheet3 Member=Component JP4 JP 1x4 2.54
+Added Member To Class: ClassName=Sheet3 Member=Component JP5 JP 1x2 2.54
+Added Member To Class: ClassName=Sheet3 Member=Component VR1 50K
+Added Room: Name=Sheet3

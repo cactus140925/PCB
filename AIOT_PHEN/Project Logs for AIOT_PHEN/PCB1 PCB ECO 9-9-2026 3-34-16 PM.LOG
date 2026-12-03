@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=+3V3 Pin=R21-1
+Removed Pin From Net: NetName=+3V3 Pin=R22-1
+Removed Pin From Net: NetName=PS0 Pin=R22-2
+Removed Member From Class: ClassName=Sheet1 Member=R21
+Removed Member From Class: ClassName=Sheet1 Member=R22
+Added Pin To Net: NetName=+3V3 Pin=U4-9
+Added Room: Name=Sheet1

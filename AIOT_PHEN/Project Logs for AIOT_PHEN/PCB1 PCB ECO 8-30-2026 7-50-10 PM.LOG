@@ -1,0 +1,23 @@
+Removed Pin From Net: NetName=GND Pin=JP1-2
+Removed Pin From Net: NetName=MOSI1 Pin=JP1-3
+Removed Pin From Net: NetName=CS_EINK Pin=JP1-4
+Removed Pin From Net: NetName=RST_EINK Pin=JP1-5
+Removed Pin From Net: NetName=+3V3 Pin=JP1-7
+Removed Pin From Net: NetName=BUSY_Eink Pin=JP1-8
+Removed Pin From Net: NetName=DC Pin=JP1-9
+Removed Pin From Net: NetName=SCK1 Pin=JP1-10
+Removed Pin From Net: NetName=GND Pin=JP1-11
+Removed Pin From Net: NetName=SCK_ Pin=JP1-12
+Added Pin To Net: NetName=RST_EINK Pin=JP1-2
+Added Pin To Net: NetName=CS_EINK Pin=JP1-3
+Added Pin To Net: NetName=MOSI1 Pin=JP1-4
+Added Pin To Net: NetName=GND Pin=JP1-5
+Added Pin To Net: NetName=SCK_ Pin=JP1-7
+Added Pin To Net: NetName=GND Pin=JP1-8
+Added Pin To Net: NetName=SCK1 Pin=JP1-9
+Added Pin To Net: NetName=DC Pin=JP1-10
+Added Pin To Net: NetName=BUSY_Eink Pin=JP1-11
+Added Pin To Net: NetName=+3V3 Pin=JP1-12
+Change Net Name : Old Net Name=BLK New Net Name=SDA
+Change Net Name : Old Net Name=SDA New Net Name=BLK
+Added Room: Name=Sheet1

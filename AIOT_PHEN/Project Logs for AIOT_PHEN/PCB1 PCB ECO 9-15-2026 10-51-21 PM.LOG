@@ -1,0 +1,21 @@
+Added Component: Designator=M2(MCP73871 MODULO)
+Add component (AddParameter): Name = "Channel ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "MPC73871 MODULO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "FootprintName"; Value = "MCP73871 MODULO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Group ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "link"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ManufacturerPart"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reuse Block"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SupplierPart"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "MPC73871 MODULO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=M2-6
+Added Pin To Net: NetName=VBAT Pin=M2-7
+Added Pin To Net: NetName=GND Pin=M2-8
+Added Pin To Net: NetName=NetH2_2 Pin=M2-9
+Added Pin To Net: NetName=GND Pin=M2-10
+Added Pin To Net: NetName=+5_CHAR Pin=M2-11
+Added Member To Class: ClassName=Sheet1 Member=Component M2 MPC73871 MODULO
+Added Room: Name=Sheet1

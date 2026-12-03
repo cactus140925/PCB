@@ -1,0 +1,6 @@
+Removed Pin From Net: NetName=VCC Pin=3.3V PB PA-3
+Change Component Designator: OldDesignator=3.3V PB PA NewDesignator=JP5
+Change Component Designator: OldDesignator=3.3V PB PA NewDesignator=JP6
+Change Component Designator: OldDesignator=GND SD IN1 IN2 NewDesignator=JP4
+Added Member To Class: ClassName=Sheet3 Member=Component JP5 JP 1x3 2.54
+Added Room: Name=Sheet3

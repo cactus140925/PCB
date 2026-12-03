@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=RST_EINK Pin=U3-11
+Removed Pin From Net: NetName=BNT2 Pin=U3-14
+Added Component: Designator=B1(pin LiPo)
+Added Pin To Net: NetName=BNT2 Pin=U3-11
+Added Pin To Net: NetName=RST_EINK Pin=U3-14
+Added Member To Class: ClassName=Sheet1 Member=Component B1 pin
+Added Member To Class: ClassName=Sheet1 Member=Component U4 GY-BNO08X COPY

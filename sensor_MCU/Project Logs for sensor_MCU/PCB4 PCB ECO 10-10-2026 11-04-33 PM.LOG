@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=A_2 Pin=U2-J1_12
+Removed Pin From Net: NetName=B_2 Pin=U2-J1_15
+Removed Pin From Net: NetName=A_3 Pin=U2-J1_16
+Removed Pin From Net: NetName=B_3 Pin=U2-J1_17
+Removed Pin From Net: NetName=A_4 Pin=U2-J1_18
+Removed Pin From Net: NetName=B_4 Pin=U2-J1_19
+Added Pin To Net: NetName=A_2 Pin=U2-J1_8
+Added Pin To Net: NetName=B_2 Pin=U2-J1_9
+Added Pin To Net: NetName=A_3 Pin=U2-J1_10
+Added Pin To Net: NetName=B_3 Pin=U2-J1_11
+Added Pin To Net: NetName=A_4 Pin=U2-J1_12
+Added Pin To Net: NetName=B_4 Pin=U2-J1_15
+Added Room: Name=Sheet2

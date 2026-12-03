@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=TX Pin=U2-J1_4
+Removed Pin From Net: NetName=RX Pin=U2-J1_5
+Added Pin To Net: NetName=RX Pin=U2-J1_4
+Added Pin To Net: NetName=TX Pin=U2-J1_5
+Added Member To Class: ClassName=Sheet2 Member=Component U1 ESP32-S3-DEVKITC-1-N16R8V
+Added Member To Class: ClassName=Sheet2 Member=Component U2 ESP32-S3-DEVKITC-1-N16R8V
+Added Room: Name=Sheet2

@@ -1,0 +1,12 @@
+Board Information Report
+Filename     : C:\Users\Public\Documents\Altium\Projects\PID+PWM\PCB3.PcbDoc
+Date         : 3/5/2026
+Time         : 12:35:22 PM
+Time Elapsed : 00:00:00
+
+Routing Information
+    Routing completion, 97.94%
+    Connections, 97
+    Connections routed, 95
+    Connections remaining, 2
+count : 4

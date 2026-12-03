@@ -1,0 +1,20 @@
+Added Component: Designator=t(ESP32S3WROOM1N8R2)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/ESP32-S3-WROOM-1-N16R8/Espressif+Systems/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Espressif Systems"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "ESP32-S3-WROOM-1-N16R8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "NON STANDARD Espressif Systems"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/ESP32-S3-WROOM-1-N16R8/Espressif+Systems/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=Nett_1 Pin=t-1
+Added Pin To Net: NetName=Nett_1 Pin=t-40
+Added Pin To Net: NetName=Nett_1 Pin=t-41
+Added Pin To Net: NetName=Nett_1 Pin=t-42
+Added Pin To Net: NetName=Nett_1 Pin=t-43
+Added Pin To Net: NetName=Nett_1 Pin=t-44
+Added Pin To Net: NetName=Nett_1 Pin=t-45
+Added Pin To Net: NetName=Nett_1 Pin=t-46
+Added Pin To Net: NetName=Nett_1 Pin=t-47
+Added Pin To Net: NetName=Nett_1 Pin=t-48
+Added Pin To Net: NetName=Nett_1 Pin=t-49
+Added Net: Name=Nett_1
+Added Member To Class: ClassName=Sheet1 Member=Component t ESP32-S3-WROOM-1-N16R8

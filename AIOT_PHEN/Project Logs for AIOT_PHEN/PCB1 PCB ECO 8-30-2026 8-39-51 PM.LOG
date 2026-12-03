@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=CS_LoRa Pin=t-31
+Removed Pin From Net: NetName=CS_SD Pin=t-35
+Added Pin To Net: NetName=CS_SD Pin=t-31
+Added Pin To Net: NetName=CS_LoRa Pin=t-35

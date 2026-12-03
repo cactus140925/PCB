@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=GND Pin=VR1-1
+Removed Pin From Net: NetName=VCC Pin=VR1-3
+Change Component Footprint: Designator=VR1 Old Footprint=VR-D1 New Footprint=VR-S1
+Change component parameters: Designator = "VR1" ("VR1"); Footprint = "VR-D1"; UniqueID = "\RQSSCSAZ" ("\RQSSCSAZ")
+Change component parameters (AddParameter): Name = "Value"; Value = "Volume 50k"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC Pin=VR1-1
+Added Pin To Net: NetName=GND Pin=VR1-3

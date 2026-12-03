@@ -1,0 +1,8 @@
+Added Pin To Net: NetName=PA Pin=H1-3
+Added Pin To Net: NetName=PA Pin=U3-31
+Added Net: Name=PA
+Added Pin To Net: NetName=PB Pin=H1-4
+Added Pin To Net: NetName=PB Pin=U3-32
+Added Net: Name=PB
+Added Member To Class: ClassName=Sheet3 Member=Component U3 STM32F103C8T6
+Added Room: Name=Sheet3

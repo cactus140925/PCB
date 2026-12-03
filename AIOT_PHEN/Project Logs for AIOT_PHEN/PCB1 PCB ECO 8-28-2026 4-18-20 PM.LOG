@@ -1,0 +1,5 @@
+Added Pin To Net: NetName=+5 Pin=U2-3
+Added Pin To Net: NetName=+5 Pin=U2-3
+Added Pin To Net: NetName=GND Pin=U2-4
+Added Pin To Net: NetName=GND Pin=U2-4
+Added Member To Class: ClassName=Sheet1 Member=Component U1 lora_rf_ra01sh

@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=LED STATE Pin=U3-4
+Removed Pin From Net: NetName=BUSY_Eink Pin=U3-9
+Added Pin To Net: NetName=BUSY_Eink Pin=U3-4
+Added Pin To Net: NetName=LED STATE Pin=U3-9
+Added Member To Class: ClassName=Sheet1 Member=Component B1 pin
+Added Member To Class: ClassName=Sheet1 Member=Component C7 106
+Added Member To Class: ClassName=Sheet1 Member=Component R8 10k
+Added Member To Class: ClassName=Sheet1 Member=Component U3 PCF8574T/3,518
+Added Member To Class: ClassName=Sheet1 Member=Component U4 GY-BNO08X COPY
+Added Room: Name=Sheet1

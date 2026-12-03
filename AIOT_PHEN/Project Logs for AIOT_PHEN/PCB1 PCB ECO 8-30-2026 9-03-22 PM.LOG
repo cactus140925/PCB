@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=BUSY Pin=t-17
+Removed Pin From Net: NetName=BUZZ Pin=t-25
+Added Pin To Net: NetName=BUZZ Pin=t-17
+Added Pin To Net: NetName=BUSY Pin=t-25

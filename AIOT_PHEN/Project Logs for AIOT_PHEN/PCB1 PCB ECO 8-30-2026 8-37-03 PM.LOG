@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=SCK Pin=t-32
+Removed Pin From Net: NetName=MOSI Pin=t-33
+Added Pin To Net: NetName=MOSI Pin=t-32
+Added Pin To Net: NetName=SCK Pin=t-33
+Added Member To Class: ClassName=Sheet1 Member=Component J1 TYPE-C-31-M-12

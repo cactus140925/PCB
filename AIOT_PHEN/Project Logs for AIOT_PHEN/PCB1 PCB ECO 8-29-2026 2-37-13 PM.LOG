@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=V_LOAD Pin=M2-8
+Change Component Comment : Designator=R16 Old Comment=330 New Comment=2k2
+Change Component Designator: OldDesignator=3V3 GND TX RX NewDesignator=JP2
+Change Component Designator: OldDesignator=U1 NewDesignator=U6
+Added Component: Designator=H2(XH2.54M-2)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH001283"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Header 2P XH2.54-2P Ð?c Th?ng"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=V_LOAD Pin=H2-1
+Added Pin To Net: NetName=NetH2_2 Pin=H2-2
+Added Pin To Net: NetName=NetH2_2 Pin=M2-8
+Added Net: Name=NetH2_2
+Added Member To Class: ClassName=Sheet1 Member=Component H2 Header 2P 2.54
+Added Member To Class: ClassName=Sheet1 Member=Component U6 DPS310
+Added Room: Name=Sheet1

@@ -1,0 +1,15 @@
+Added Pin To Net: NetName=GND Pin=SW1-2
+Added Pin To Net: NetName=GND Pin=SW1-4
+Added Pin To Net: NetName=GND Pin=SW2-2
+Added Pin To Net: NetName=GND Pin=SW2-4
+Added Pin To Net: NetName=SCL Pin=U3-14
+Added Pin To Net: NetName=SDA Pin=U3-15
+Added Pin To Net: NetName=DAO Pin=SW2-1
+Added Pin To Net: NetName=DAO Pin=SW2-3
+Added Pin To Net: NetName=DAO Pin=U3-29
+Added Net: Name=DAO
+Added Pin To Net: NetName=STOP Pin=SW1-1
+Added Pin To Net: NetName=STOP Pin=SW1-3
+Added Pin To Net: NetName=STOP Pin=U3-30
+Added Net: Name=STOP
+Added Room: Name=Sheet3

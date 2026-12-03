@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=DIO3 Pin=t-6
+Removed Pin From Net: NetName=DIO1 Pin=t-12
+Removed Pin From Net: NetName=SOS Pin=t-38
+Removed Pin From Net: NetName=ADC_BAT Pin=t-39
+Added Pin To Net: NetName=ADC_BAT Pin=t-6
+Added Pin To Net: NetName=SOS Pin=t-12
+Added Pin To Net: NetName=DIO1 Pin=t-38
+Added Pin To Net: NetName=DIO3 Pin=t-39

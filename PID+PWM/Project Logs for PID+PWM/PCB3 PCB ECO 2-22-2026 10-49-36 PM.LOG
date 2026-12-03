@@ -1,0 +1,7 @@
+Added Component: Designator=SW1(SW4)
+Add component (AddParameter): Name = "Value"; Value = "Button chip 4 pin"; VariantName = "[No Variations]"
+Added Component: Designator=SW2(SW4)
+Add component (AddParameter): Name = "Value"; Value = "Button chip 4 pin"; VariantName = "[No Variations]"
+Added Member To Class: ClassName=Sheet3 Member=Component SW1 SW
+Added Member To Class: ClassName=Sheet3 Member=Component SW2 SW
+Added Room: Name=Sheet3

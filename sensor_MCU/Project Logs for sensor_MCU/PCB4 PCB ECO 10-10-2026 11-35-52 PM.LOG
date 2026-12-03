@@ -1,0 +1,88 @@
+Added Component: Designator=JP9(JP 1x5 DT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH000903"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Ð?c 2.54MM 1x40P Th?ng 11MM"; VariantName = "[No Variations]"
+Added Component: Designator=JP10(JP 1x8 CT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004006"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Cái 2.54MM 1x20P Th?ng"; VariantName = "[No Variations]"
+Added Component: Designator=JP11(JP 1x8 CT)
+Add component (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ghi_Chu"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ma_Hang"; Value = "MH004006"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ten_Linh_Kien"; Value = "Jump Ðon Cái 2.54MM 1x20P Th?ng"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetJP9_1 Pin=JP9-1
+Added Pin To Net: NetName=NetJP9_1 Pin=U1-J1_6
+Added Net: Name=NetJP9_1
+Added Pin To Net: NetName=NetJP9_2 Pin=JP9-2
+Added Pin To Net: NetName=NetJP9_2 Pin=U1-J1_13
+Added Net: Name=NetJP9_2
+Added Pin To Net: NetName=NetJP9_3 Pin=JP9-3
+Added Pin To Net: NetName=NetJP9_3 Pin=U1-J3_5
+Added Net: Name=NetJP9_3
+Added Pin To Net: NetName=NetJP9_4 Pin=JP9-4
+Added Pin To Net: NetName=NetJP9_4 Pin=U1-J3_4
+Added Net: Name=NetJP9_4
+Added Pin To Net: NetName=NetJP9_5 Pin=JP9-5
+Added Pin To Net: NetName=NetJP9_5 Pin=U1-J3_14
+Added Net: Name=NetJP9_5
+Added Pin To Net: NetName=NetJP10_1 Pin=JP10-1
+Added Pin To Net: NetName=NetJP10_1 Pin=U2-J3_13
+Added Net: Name=NetJP10_1
+Added Pin To Net: NetName=NetJP10_2 Pin=JP10-2
+Added Pin To Net: NetName=NetJP10_2 Pin=U2-J3_12
+Added Net: Name=NetJP10_2
+Added Pin To Net: NetName=NetJP10_3 Pin=JP10-3
+Added Pin To Net: NetName=NetJP10_3 Pin=U2-J3_11
+Added Net: Name=NetJP10_3
+Added Pin To Net: NetName=NetJP10_4 Pin=JP10-4
+Added Pin To Net: NetName=NetJP10_4 Pin=U2-J3_10
+Added Net: Name=NetJP10_4
+Added Pin To Net: NetName=NetJP10_5 Pin=JP10-5
+Added Pin To Net: NetName=NetJP10_5 Pin=U2-J3_15
+Added Net: Name=NetJP10_5
+Added Pin To Net: NetName=NetJP10_6 Pin=JP10-6
+Added Pin To Net: NetName=NetJP10_6 Pin=U2-J1_14
+Added Net: Name=NetJP10_6
+Added Pin To Net: NetName=NetJP10_7 Pin=JP10-7
+Added Pin To Net: NetName=NetJP10_7 Pin=U2-J3_17
+Added Net: Name=NetJP10_7
+Added Pin To Net: NetName=NetJP10_8 Pin=JP10-8
+Added Pin To Net: NetName=NetJP10_8 Pin=U2-J3_16
+Added Net: Name=NetJP10_8
+Added Pin To Net: NetName=NetJP11_1 Pin=JP11-1
+Added Pin To Net: NetName=NetJP11_1 Pin=U1-J3_13
+Added Net: Name=NetJP11_1
+Added Pin To Net: NetName=NetJP11_2 Pin=JP11-2
+Added Pin To Net: NetName=NetJP11_2 Pin=U1-J3_12
+Added Net: Name=NetJP11_2
+Added Pin To Net: NetName=NetJP11_3 Pin=JP11-3
+Added Pin To Net: NetName=NetJP11_3 Pin=U1-J3_11
+Added Net: Name=NetJP11_3
+Added Pin To Net: NetName=NetJP11_4 Pin=JP11-4
+Added Pin To Net: NetName=NetJP11_4 Pin=U1-J3_10
+Added Net: Name=NetJP11_4
+Added Pin To Net: NetName=NetJP11_5 Pin=JP11-5
+Added Pin To Net: NetName=NetJP11_5 Pin=U1-J3_15
+Added Net: Name=NetJP11_5
+Added Pin To Net: NetName=NetJP11_6 Pin=JP11-6
+Added Pin To Net: NetName=NetJP11_6 Pin=U1-J1_14
+Added Net: Name=NetJP11_6
+Added Pin To Net: NetName=NetJP11_7 Pin=JP11-7
+Added Pin To Net: NetName=NetJP11_7 Pin=U1-J3_17
+Added Net: Name=NetJP11_7
+Added Pin To Net: NetName=NetJP11_8 Pin=JP11-8
+Added Pin To Net: NetName=NetJP11_8 Pin=U1-J3_16
+Added Net: Name=NetJP11_8
+Added Member To Class: ClassName=Sheet2 Member=Component JP9 JP 1x5 2.54
+Added Member To Class: ClassName=Sheet2 Member=Component JP10 JP 1x8 2.54
+Added Member To Class: ClassName=Sheet2 Member=Component JP11 JP 1x8 2.54
+Added Room: Name=Sheet2

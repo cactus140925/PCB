@@ -1,0 +1,5 @@
+Added Component: Designator=B1(pin LiPo)
+Added Member To Class: ClassName=Sheet1 Member=Component B1 pin
+Added Member To Class: ClassName=Sheet1 Member=Component U1 DPS310
+Added Member To Class: ClassName=Sheet1 Member=Component U1 lora_rf_ra01sh
+Added Room: Name=Sheet1
